@@ -1,0 +1,14 @@
+.card-body {
+    width: 300px;
+    height: 300px;
+    margin: 0px auto;
+    background-color: red;
+    transition: width 1s, height 4s, background-color 2s;
+}
+
+
+.card-body:hover {
+    background-color: lightgray;
+
+}
+
